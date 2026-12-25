@@ -16,7 +16,7 @@ export const LevelOneFluffy: React.FC<LevelOneProps> = ({ currentPlayer, onCompl
   const [isPlaying, setIsPlaying] = useState(false);
   const [message, setMessage] = useState("Drücke 'SPIELEN', wenn der Balken im Grünen ist!");
   
-  const requestRef = useRef<number>();
+  const requestRef = useRef<number | undefined>(undefined);
   const speedRef = useRef(1.5);
   
   // Sounds
